@@ -43,6 +43,18 @@
 </div>
 
 <div class="de-article-list">
+  <article class="de-article-card" data-article-tags="AI,Adoption,Careers" data-article-author="Matthew Gibbons">
+    <div class="de-article-tags" aria-label="Article tags">
+      <button type="button" data-article-tag="AI">AI</button>
+      <button type="button" data-article-tag="Adoption">Adoption</button>
+      <button type="button" data-article-tag="Careers">Careers</button>
+    </div>
+    <a class="de-article-card__link" href="your-ai-project-is-a-data-project/">
+      <h3>Your AI Project Is a Data Project in Disguise</h3>
+      <p>The gap between an impressive AI demo and a disappointing deployment is almost never the model. It's the data the system meets on Monday morning.</p>
+    </a>
+    <p class="de-byline">By Matthew Gibbons · 18 December 2026</p>
+  </article>
   <article class="de-article-card" data-article-tags="Networking,AI,Careers" data-article-author="Gary Martyn">
     <div class="de-article-tags" aria-label="Article tags">
       <button type="button" data-article-tag="Networking">Networking</button>
